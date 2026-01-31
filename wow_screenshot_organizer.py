@@ -3,7 +3,7 @@ import shutil
 import time
 
 SOURCE_DIR = "G:\Games\Blizzard\World of Warcraft"
-TARGET_DIR = "H:\Media\Screenshots\World of Warcraft"
+TARGET_DIR = "D:\Media\Screenshots\World of Warcraft"
 GAMES = ["_retail_", "_classic_"]
 
 for GAME in GAMES:
@@ -29,9 +29,8 @@ for GAME in GAMES:
             destination_path = os.path.join(destination_directory, filename)
             if not os.path.exists(destination_directory):
                 os.makedirs(destination_directory)
-                print("      Created directory [%s]" % destination_directory)
+                print("     > Created directory [%s] ###" % destination_directory)
             shutil.move(source_path, destination_path)
-            print("      Moved file [%s] to [%s]" %
-                  (source_path, destination_path))
+            print("     > Moved file to [%s]" % (destination_path))
         else:
             print("      File [%s] ignored" % source_path)
